@@ -4,16 +4,16 @@
     "net10.0": {
       "Microsoft.CodeAnalysis.CSharp.Workspaces": {
         "type": "Direct",
-        "requested": "[5.9.0, )",
-        "resolved": "5.9.0",
-        "contentHash": "D2zqK/k16fto0yMz0hcXMTkzOxEwMDJyA1mu/KXF9Befwz4zub3MpHQD8FeRxJtVSSsC3dQFYBw7zu7r/pfO7g==",
+        "requested": "[5.12.0, )",
+        "resolved": "5.12.0",
+        "contentHash": "pYIu3+fWc+pqqAryYeiKZV4AqwG/yM/3UPwV9gtpsyBI+Jo1cL/3lNiWCA6tmtFAZXmwjKZuofSU3uu1TPhcbQ==",
         "dependencies": {
           "Humanizer.Core": "2.14.1",
-          "Microsoft.CodeAnalysis.Analyzers": "5.9.0-1.26328.17",
-          "Microsoft.CodeAnalysis.CSharp": "[5.9.0]",
-          "Microsoft.CodeAnalysis.Common": "[5.9.0]",
-          "Microsoft.CodeAnalysis.Workspaces.Common": "[5.9.0]",
-          "System.Composition": "10.0.1"
+          "Microsoft.CodeAnalysis.Analyzers": "5.9.0",
+          "Microsoft.CodeAnalysis.CSharp": "[5.12.0]",
+          "Microsoft.CodeAnalysis.Common": "[5.12.0]",
+          "Microsoft.CodeAnalysis.Workspaces.Common": "[5.12.0]",
+          "System.Composition": "10.0.10"
         }
       },
       "Microsoft.CodeAnalysis.PublicApiAnalyzers": {
@@ -24,15 +24,15 @@
       },
       "System.Composition": {
         "type": "Direct",
-        "requested": "[10.0.15, )",
-        "resolved": "10.0.15",
-        "contentHash": "tF+uBYeFaPOsU+61mDFZYIU26M9zH4hMkGshCVpdKFl+WozvKmPE+akyoxN76r4j2itnUUBrnPJ2iIFfEEAsmg==",
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "ZChfV5Op/+8DR52EmOv0nCL/73nLXBWxfQlNB6KAKuUf0FMVBsWyPHi3uzBXIJJlhq09yu+yCJcQUqtC0FBAZA==",
         "dependencies": {
-          "System.Composition.AttributedModel": "10.0.15",
-          "System.Composition.Convention": "10.0.15",
-          "System.Composition.Hosting": "10.0.15",
-          "System.Composition.Runtime": "10.0.15",
-          "System.Composition.TypedParts": "10.0.15"
+          "System.Composition.AttributedModel": "10.0.16",
+          "System.Composition.Convention": "10.0.16",
+          "System.Composition.Hosting": "10.0.16",
+          "System.Composition.Runtime": "10.0.16",
+          "System.Composition.TypedParts": "10.0.16"
         }
       },
       "Humanizer.Core": {
@@ -42,60 +42,60 @@
       },
       "Microsoft.CodeAnalysis.Analyzers": {
         "type": "Transitive",
-        "resolved": "5.9.0-1.26328.17",
-        "contentHash": "HP9NNk8ZjOSI2hgOyXnQg+kv7/X837Vr2nAlXiGAtqtYnYKjRRa1UmQFr8KFs5ynGYKqfbb8zB9APoWjiAGdMg=="
+        "resolved": "5.9.0",
+        "contentHash": "jMNOo+uoBGiWbZ6Wx0dqU93r5WD4P5WnIRZdoz67RP5N09OUetHgAbo4L7hihOH1NHdD2TgW5/l+SP4gQukwww=="
       },
       "Microsoft.CodeAnalysis.Common": {
         "type": "Transitive",
-        "resolved": "5.9.0",
-        "contentHash": "IYaIaUWdIx539AReKZOBEqTskFusZfCh/wFSPilDvCn5Say8MegLw2LONcSIcVy+v3Gzv53qYBspgvBGSErfbQ==",
+        "resolved": "5.12.0",
+        "contentHash": "0C7o9ys497xp0kZ64sL7C6nY/5WPQlxia28VlezdonBmjxbC6mIovAYs8mBoh/QooxBBZQCo/wMuZnV1kNk9GA==",
         "dependencies": {
-          "Microsoft.CodeAnalysis.Analyzers": "5.9.0-1.26328.17"
+          "Microsoft.CodeAnalysis.Analyzers": "5.9.0"
         }
       },
       "Microsoft.CodeAnalysis.CSharp": {
         "type": "Transitive",
-        "resolved": "5.9.0",
-        "contentHash": "7JGDA0UT1+h7k9ZcA3rF4eFC8+QPq1xyYaXxag4p8r/zzPurEJxvdi7aM+MRL/SfP7XADXpWF/pl/eUYXOq/ww==",
+        "resolved": "5.12.0",
+        "contentHash": "6W6vBcpQFjlxog+KUGNM2fFy+XA2StC1PtnkEkechk68vFy3a28tGjEdnoA7NrxhMdr8a+zh/AmiUtBAmdkQPg==",
         "dependencies": {
-          "Microsoft.CodeAnalysis.Analyzers": "5.9.0-1.26328.17",
-          "Microsoft.CodeAnalysis.Common": "[5.9.0]"
+          "Microsoft.CodeAnalysis.Analyzers": "5.9.0",
+          "Microsoft.CodeAnalysis.Common": "[5.12.0]"
         }
       },
       "System.Composition.AttributedModel": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "oqwGfyF9UorDJVX7wpfHS1zm+KoTlO2hQC56csL9nfd8FmLi+GXu5ialGKOPgQALtOXaeNSWJiEVKrepNU7RrQ=="
+        "resolved": "10.0.16",
+        "contentHash": "rsdmX2wqBq6NsFBXRiWZolYE0t1s4/RAa3KwdJNk5Z84iBAnOtSvlP3v+KOBMdYlD4jIkcxwEqPCGwNgP9MRvQ=="
       },
       "System.Composition.Convention": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "tzD1VUBzQAZ8j6uA25NS+zcRLNEMngY61vV8Cc2Z3I+yPKv3TELyCuOjBbUtoWKTaPh0uzGRVyX5Qr6KPW4QAA==",
+        "resolved": "10.0.16",
+        "contentHash": "U5lvQ8w1DlTw+X9LIcAbcwztp0J2A9XLnERM5A+zKmDB5aKeUuKKQCcQt9q8ozue+iRUN5BndPgTPNLyOgsV0w==",
         "dependencies": {
-          "System.Composition.AttributedModel": "10.0.15"
+          "System.Composition.AttributedModel": "10.0.16"
         }
       },
       "System.Composition.Hosting": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "kQYnw+UoKirF4AaewuPKyNbYck7ov6mDGAh9Ol+QVzAE4TBSIwEslNkufRJ5mugDYdID1JPVj5/kgU0lMjfyqA==",
+        "resolved": "10.0.16",
+        "contentHash": "rq2Mk5DtO7ilavYUpfZ5jv0vrcBRr2ZTDOOwW6s+Pweu6y21loBxuc+dXq4MzmIC8JWsmPDQ/teYc29t/V3qHQ==",
         "dependencies": {
-          "System.Composition.Runtime": "10.0.15"
+          "System.Composition.Runtime": "10.0.16"
         }
       },
       "System.Composition.Runtime": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "jELOpwM0pMl4I4Fo8Tuv4i3tbu/hqGQSXjbrQ0NlMrC1YjOAZD3Q8FW/kF5aHdNslDwNDEzVQ84N95bLbYNx5A=="
+        "resolved": "10.0.16",
+        "contentHash": "wGnTHDv+e960As6D6895A6evN86SoWPxzUEJiV1ZuJP0+MhwD58re5s7O2A8TtZeYvK3bsNkiejOahZJFwPu0g=="
       },
       "System.Composition.TypedParts": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "5Y9+JXSO9VsNKZV/aAYGjduLS0vx4KMtiqlDqCu2EwbyTB8bCuhEYNqTy/8Cj7ExBkpwBmY7uURzvU3uetnUbw==",
+        "resolved": "10.0.16",
+        "contentHash": "hQMdahuEAknfcwAKLWoABo4JBgQJj481aLlB4AogJ+xY+/5oEP4J5deTKSXsn9HDn1Xb2TGWgD2DIGR2uX3/qw==",
         "dependencies": {
-          "System.Composition.AttributedModel": "10.0.15",
-          "System.Composition.Hosting": "10.0.15",
-          "System.Composition.Runtime": "10.0.15"
+          "System.Composition.AttributedModel": "10.0.16",
+          "System.Composition.Hosting": "10.0.16",
+          "System.Composition.Runtime": "10.0.16"
         }
       },
       "roslyn.workbench.mcp.abstractions": {
@@ -107,13 +107,13 @@
       "Microsoft.CodeAnalysis.Workspaces.Common": {
         "type": "CentralTransitive",
         "requested": "[5.9.0, )",
-        "resolved": "5.9.0",
-        "contentHash": "1A6jz50NG4nOEW8tX5+h+MyHqjWL0mPGwrUdwu+OlTfyknLo0GfxSqj4zEks8uVUdHdo9v8Ir9dHxACf8iYNEA==",
+        "resolved": "5.12.0",
+        "contentHash": "s2kdxHJMthfIvYqn1yHxzS2IfH/541/b4jpwRD1JhZtldYgily5K8oGfKJEvpnCscItwuQLgLsq2OvWyvA0ugw==",
         "dependencies": {
           "Humanizer.Core": "2.14.1",
-          "Microsoft.CodeAnalysis.Analyzers": "5.9.0-1.26328.17",
-          "Microsoft.CodeAnalysis.Common": "[5.9.0]",
-          "System.Composition": "10.0.1"
+          "Microsoft.CodeAnalysis.Analyzers": "5.9.0",
+          "Microsoft.CodeAnalysis.Common": "[5.12.0]",
+          "System.Composition": "10.0.10"
         }
       }
     }

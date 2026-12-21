@@ -5,6 +5,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.Diagnostics.NETCore.Client" />
     <PackageReference Include="Microsoft.Diagnostics.Tracing.TraceEvent" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
     <PackageReference Include="ModelContextProtocol" />
   </ItemGroup>
   <ItemGroup>

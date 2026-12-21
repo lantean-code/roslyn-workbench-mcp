@@ -10,10 +10,12 @@
     <PackageReference Include="AwesomeAssertions" />
     <PackageReference Include="coverlet.MTP" />
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Analyzer.Testing" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
     <PackageReference Include="Microsoft.Testing.Extensions.HangDump" />
     <PackageReference Include="Microsoft.Testing.Extensions.TrxReport" />
     <PackageReference Include="ModelContextProtocol" />
     <!-- Override the vulnerable PKCS dependency inherited from the analyser testing packages. -->
+    <PackageReference Include="NuGet.Versioning" />
     <PackageReference Include="System.Security.Cryptography.Pkcs" PrivateAssets="all" />
     <PackageReference Include="xunit.v3.mtp-v2" />
   </ItemGroup>
